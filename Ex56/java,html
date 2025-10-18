@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thoi Cam Dao</title>
+    <script>
+        function inputData() {
+            let input = document.getElementById("inputText").value;
+            document.getElementById("outputText").value = input;
+        }
+
+        function convertToUpperCase() {
+            let input = document.getElementById("inputText").value;
+            document.getElementById("outputText").value = input.toUpperCase();
+        }
+
+        function convertToLowerCase() {
+            let input = document.getElementById("inputText").value;
+            document.getElementById("outputText").value = input.toLowerCase();
+        }
+
+        function splitLines() {
+            let input = document.getElementById("inputText").value;
+            document.getElementById("outputText").value = input.split(" ").join("\n");
+        }
+
+        function countCharacters() {
+            let input = document.getElementById("inputText").value;
+            document.getElementById("outputText").value = "Số ký tự: " + input.length;
+        }
+
+        function reverseString() {
+            let input = document.getElementById("inputText").value;
+            let reversed = input.split("").reverse().join("");
+            document.getElementById("outputText").value = reversed;
+        }
+    </script>
+</head>
+<body>
+    <table border="1" style="width: 100%;">
+        <tr>
+            <th>Nhập dữ liệu</th>
+            <th>Kết quả</th>
+        </tr>
+        <tr>
+            <td><textarea id="inputText" rows="5" style="width: 100%;"></textarea></td>
+            <td><textarea id="outputText" rows="5" style="width: 100%;" readonly></textarea></td>
+        </tr>
+    </table>
+    <br/>
+    <button onclick="inputData()">Nhập dữ liệu</button>
+    <button onclick="convertToUpperCase()">In chữ Hoa</button>
+    <button onclick="convertToLowerCase()">In chữ thường</button>
+    <button onclick="splitLines()">In mỗi từ trên một dòng</button>
+    <button onclick="countCharacters()">Đếm số ký tự</button>
+    <button onclick="reverseString()">In Ngược âm, phụ âm</button>
+    <br/><br/>
+    <a href="https://www.w3schools.com/jsref/jsref_obj_string.asp" target="_blank">Xem Website xử lý chuỗi w3c</a>
+</body>
+</html>
